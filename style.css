@@ -1,0 +1,7 @@
+header {
+  background: url('wedding-bg.jpg') center/cover no-repeat;
+}
+
+header h1, header p {
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.6);
+}
